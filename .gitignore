@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Virtual Environments
+env/
+.venv/
+venv/
+
+# System files
+.DS_Store
+venv/
+__pycache__/
+*.pyc
+*.pkl
+*.h5
+*.pt
+.env
